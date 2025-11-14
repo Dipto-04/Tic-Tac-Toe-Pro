@@ -1,6 +1,9 @@
 About This Game
 
+
 Tic Tac Toe Pro is an advanced, modern version of the classic Tic Tac Toe game, developed using Python and Tkinter. Unlike the basic versions, this game is designed to feel like a full app experience with a graphical user interface, colorful themes, and smart AI.
+
+
 
 Key Features:
 
@@ -22,11 +25,16 @@ Key Features:
 
 📚 Expandable Framework: Code structured for easy addition of new features, AI improvements, or mobile adaptation.
 
+
 This game is perfect for beginners learning Python and for anyone who loves a visually appealing and interactive Tic Tac Toe experience.
+
+
 
 Future Updates
 
+
 The following improvements and features are planned for upcoming versions:
+
 
 🎵 Sound Effects: Move clicks, win celebrations, and error sounds to enhance engagement.
 
@@ -49,5 +57,6 @@ The following improvements and features are planned for upcoming versions:
 🏅 Achievements & Rewards: Unlock achievements for winning streaks or difficult AI victories.
 
 📝 Game History: Store match history with stats for each player for long-term tracking.
+
 
 These updates aim to transform Tic Tac Toe Pro from a desktop game into a fully professional, modern, and expandable gaming app.
